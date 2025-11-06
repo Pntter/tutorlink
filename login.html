@@ -1,0 +1,43 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login — TutorLink</title>
+  <link rel="icon" href="/assets/img/favicon.ico">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="bg-neutral-950 text-gray-200">
+
+<header class="header sticky top-0 z-30">
+  <div class="mx-auto max-w-7xl px-4 py-3 flex items-center gap-3">
+    <a href="/index.html" class="font-bold tracking-tight text-lime-300">TutorLink</a>
+    <span class="text-gray-600">/</span>
+    <nav class="hidden-on-mobile items-center gap-6">
+      <a href="/notes.html" class="hover:text-lime-400">Notes</a>
+      <a href="/index.html#features" class="hover:text-lime-400">Features</a>
+      <a href="/index.html#faq" class="hover:text-lime-400">FAQ</a>
+    </nav>
+    <div class="ml-auto flex items-center gap-2">
+      <a id="loginBtn" href="/login.html" class="btn btn-ghost">Log in</a>
+      <a id="signupBtn" href="/signup.html" class="btn btn-primary">Join Free</a>
+      <a id="userBtn" href="/notes.html" class="btn btn-ghost hidden">@user</a>
+      <a id="logoutBtn" href="#" class="btn btn-ghost hidden md:inline-flex">Logout</a>
+    </div>
+  </div>
+</header>
+
+  <div class="min-h-[80vh] flex items-center justify-center p-6">
+    <form id="loginForm" class="w-full max-w-sm space-y-4 card">
+      <h1 class="text-xl font-semibold text-lime-200">Log in</h1>
+      <input id="li_username" placeholder="Username" class="input w-full" required>
+      <input id="li_password" type="password" placeholder="Password" class="input w-full" required>
+      <button class="btn btn-primary w-full">Log in</button>
+      <p class="text-sm text-gray-400">No account? <a href="/signup.html" class="link">Sign up</a></p>
+    </form>
+  </div>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>
